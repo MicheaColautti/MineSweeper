@@ -1,0 +1,7 @@
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/backend/src/main/java/ch/supsi/minesweeper/controller/EventHandler.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/backend/src/main/java/ch/supsi/minesweeper/model/AbstractModel.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/backend/src/main/java/ch/supsi/minesweeper/model/Cell.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/backend/src/main/java/ch/supsi/minesweeper/model/GameEventHandler.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/backend/src/main/java/ch/supsi/minesweeper/model/GameModel.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/backend/src/main/java/ch/supsi/minesweeper/model/GamePersistence.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/backend/src/main/java/ch/supsi/minesweeper/model/PlayerEventHandler.java

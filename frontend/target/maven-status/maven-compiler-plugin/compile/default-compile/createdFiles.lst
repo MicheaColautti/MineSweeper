@@ -1,0 +1,17 @@
+ch/supsi/minesweeper/view/ControlledView.class
+ch/supsi/minesweeper/view/GameBoardViewFxml.class
+ch/supsi/minesweeper/view/UncontrolledView.class
+ch/supsi/minesweeper/view/UncontrolledFxView.class
+ch/supsi/minesweeper/controller/GameController.class
+ch/supsi/minesweeper/MainFx.class
+ch/supsi/minesweeper/view/PreferencesDialog$Result.class
+ch/supsi/minesweeper/view/MenuBarViewFxml.class
+ch/supsi/minesweeper/view/HelpDialog.class
+ch/supsi/minesweeper/view/DataView.class
+ch/supsi/minesweeper/view/UserFeedbackViewFxml.class
+ch/supsi/minesweeper/i18n/LanguageManager.class
+ch/supsi/minesweeper/view/PreferencesDialog.class
+ch/supsi/minesweeper/i18n/Localizable.class
+ch/supsi/minesweeper/view/ControlledFxView.class
+ch/supsi/minesweeper/Main.class
+ch/supsi/minesweeper/view/AboutDialog.class

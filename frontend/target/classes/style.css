@@ -1,0 +1,11 @@
+.covered {
+    -fx-background-color: #4CAF50; /* verde */
+}
+
+.revealed {
+    -fx-background-color: #D3D3D3; /* grigio chiaro */
+}
+
+.flagged {
+    -fx-background-color: #FF8C00; /* arancio */
+}

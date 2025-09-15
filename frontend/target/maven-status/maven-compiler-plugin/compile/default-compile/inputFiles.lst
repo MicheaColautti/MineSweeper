@@ -1,0 +1,16 @@
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/Main.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/MainFx.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/controller/GameController.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/i18n/LanguageManager.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/i18n/Localizable.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/AboutDialog.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/ControlledFxView.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/ControlledView.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/DataView.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/GameBoardViewFxml.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/HelpDialog.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/MenuBarViewFxml.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/PreferencesDialog.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/UncontrolledFxView.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/UncontrolledView.java
+/Users/micheacolautti/Documents/06. GitHub/MineSweeper/frontend/src/main/java/ch/supsi/minesweeper/view/UserFeedbackViewFxml.java
